@@ -1,0 +1,8 @@
+# tkinter is part of the Python standard library but requires a separate
+# Homebrew package on macOS when using Homebrew Python:
+#
+#   brew install python-tk@3.14
+#
+# Replace 3.14 with your Python version (check with: python3 --version)
+#
+# No pip packages required.

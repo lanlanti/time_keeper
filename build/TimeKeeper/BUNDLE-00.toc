@@ -1,0 +1,3 @@
+([('TimeKeeper',
+   '/Users/tim/Library/CloudStorage/SynologyDrive-Mac-Monile/time_keeper/dist/TimeKeeper',
+   'EXECUTABLE')],)
